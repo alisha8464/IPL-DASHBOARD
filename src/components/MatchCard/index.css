@@ -1,0 +1,65 @@
+.card-item {
+  max-width: 300px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: 16px;
+  padding-right: 16px;
+  margin-bottom: 20px;
+  background-color: #0f172a;
+  border-radius: 8px;
+}
+.card-item img {
+  height: 150px;
+  max-width: 150px;
+}
+.team {
+  color: white;
+  font-size: 23px;
+  font-family: 'Bree Serif';
+  text-align: center;
+}
+.recent-result {
+  color: white;
+  font-size: 19px;
+  font-family: 'Bree Serif';
+  text-align: center;
+}
+.match-status {
+  font-size: 17px;
+  text-align: center;
+  font-family: 'Bree Serif';
+}
+.green {
+  color: #18ed66;
+}
+.red {
+  color: #e31a1a;
+}
+
+@media screen and (max-width: 576px) {
+  .card-item {
+    margin-left: 0;
+    padding-top: 14px;
+    padding-bottom: 14px;
+    padding-left: 16px;
+    padding-right: 16px;
+    justify-content: flex-start;
+    align-items: flex-start;    
+  }
+  .card-item img {
+    height: 90px;
+    width: 90px;
+  }
+  .team {
+    font-size: 18px;
+  }
+  .recent-result {
+    color: 17px;
+  }
+  .match-status {
+    font-size: 16px;
+  }
+}

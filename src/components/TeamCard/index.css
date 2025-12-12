@@ -1,0 +1,42 @@
+.team-card {
+  border: 1px solid pink;
+  width: 350px;
+  padding: 12px;
+  background-color: #ffffff33;
+  border-radius: 8px;
+}
+
+.link {
+  display: flex; /* IMPORTANT */
+  align-items: center; /* Align image + text */
+  gap: 1rem;
+  text-decoration: none;
+}
+
+.team-img {
+  width: 80px;
+  height: 80px;
+}
+.team-name {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  font-size: 20px;
+  font-weight: 500;
+}
+
+@media screen and (max-width: 576px) {
+  .team-card {
+    max-width: 300px;
+    padding: 8px;
+  }
+  .link {
+    gap: 14px;
+  }
+  .team-img {
+    height: 60px;
+    width: 60px;
+  }
+  .team-name {
+    font-size: 18px;
+  }
+}

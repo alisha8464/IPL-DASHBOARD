@@ -1,0 +1,98 @@
+.card-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1100px;
+  margin-top: 20px;
+}
+.latest-heading {
+  color: #ffffff;
+  font-size: 16px;
+  font-family: 'Roboto';
+}
+.three-items-container {
+  /* border: 1px solid white; */
+  padding: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #0f172a;
+  border-radius: 8px;
+}
+.competing-team {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  font-size: 25px;
+}
+.date {
+  color: #ffffff;
+  font-size: 1rem;
+  font-family: 'Bree Serif';
+}
+.venue {
+  color: #ffffff;
+  font-size: 1rem;
+  font-family: 'Bree Serif';
+}
+.result {
+  color: #ffffff;
+  font-size: 1rem;
+  font-family: 'Bree Serif';
+}
+.team-logo {
+  max-width: 150px;
+  width: 100%;
+}
+.two-containers {
+  /* border: 1px solid yellow; */
+}
+.innings {
+  color: #ffffff;
+  font-size: 18px;
+  font-family: 'Bree Serif';
+}
+.first-innings {
+  color: #ffffff;
+  font-size: 13px;
+  font-family: 'Bree Serif';
+}
+.man {
+  color: #ffffff;
+  font-size: 18px;
+  font-family: 'Bree Serif';
+  font-weight: 700;
+}
+.man-of-the-match {
+  color: #ffffff;
+  font-size: 14px;
+  font-family: 'Bree Serif';
+}
+.umpire {
+  font-size: 20px;
+  font-family: 'Bree Serif';
+  color: #ffffff;
+}
+.match-umpires {
+  color: #ffffff;
+  font-size: 14px;
+  font-family: 'Bree Serif';
+}
+@media screen and (min-width: 768px) {
+  .two-containers {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-width: 650px;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .two-containers {
+    flex-direction: column;
+  }
+  .three-items-container {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+}
